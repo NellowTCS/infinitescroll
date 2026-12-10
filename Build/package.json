@@ -24,7 +24,7 @@
     "vite": "^8.3.4"
   },
   "devDependencies": {
-    "@vite-pwa/assets-generator": "^1.0.4",
+    "@vite-pwa/assets-generator": "^2.0.0",
     "cross-env": "^10.1.0",
     "sharp": "^0.35.5",
     "vite-plugin-pwa": "^2.0.0",
